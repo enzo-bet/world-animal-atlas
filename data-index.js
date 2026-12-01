@@ -12,5 +12,8 @@ const EDU_TYPES = {
   horsebreed: { n: "Horse breeds", count: 164, min: 10, person: 0, f: ["Group"] },
   farmbreed: { n: "Farm animal breeds", count: 134, min: 10, person: 0, f: ["Group"] },
   individual: { n: "Famous animals", count: 484, min: 6, person: 0, f: ["Owner", "Known for"] },
-  zoo: { n: "Zoos and aquariums", count: 136, min: 12, person: 0, f: ["City"] }
+  zoo: { n: "Zoos and aquariums", count: 136, min: 12, person: 0, f: ["City"] },
+  mascot: { n: "Mascots", count: 30, min: 6, person: 0, f: ["Mascot of"] },
+  fictionalanimal: { n: "Fictional animals", count: 119, min: 6, person: 0, f: ["Creator", "Appears in", "Franchise"] },
+  monster: { n: "Monsters and fictional creatures", count: 88, min: 6, person: 0, f: ["Creator", "Appears in", "Franchise"] }
 };
