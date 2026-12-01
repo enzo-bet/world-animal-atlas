@@ -49,7 +49,7 @@
 ["Zoo Aquarium de Madrid",1994806,1972,"OsosPardosZooMadrid.JPG","Zoo Aquarium de Madrid",19,"Point(-3.7625 40.408611)",0,"Spain","public aquarium|zoo","Madrid"],
 ["Riga Zoo",2984677,1912,"Riga Zoo.jpg","Riga Zoo",19,"Point(24.16 57.0067)",0,"Latvia","zoo","Riga|Rīga"],
 ["Antwerp Zoo",220003,1843,"Antwerpen Zoo Entrance 1.jpg","Antwerp Zoo",19,"Point(4.423333 51.216389)",0,"Belgium","tourist destination|zoo","Antwerp"],
-["Karagandy Zoo",290283,1938,"","Karaganda Zoo",19,"Point(73.06023889 49.786725)",0,"Kazakhstan","zoo","Karaganda"],
+["Karagandy Zoo",290283,1938,"Argali.jpg","Karaganda Zoo",19,"Point(73.06023889 49.786725)",0,"Kazakhstan","zoo","Karaganda"],
 ["Shedd Aquarium",2166515,1930,"The Shedd Aquarium - 7714039518.jpg","Shedd Aquarium",19,"Point(-87.613889 41.867778)",0,"United States","nonprofit organization|public aquarium","Near South Side"],
 ["Toronto Zoo",741395,1974,"TorontoZoo.jpg","Toronto Zoo",19,"Point(-79.182222222 43.820277777)",0,"Canada","municipal company|nonprofit organization|zoo","Ontario"],
 ["Kuala Lumpur Bird Park",2660049,1991,"KL Bird park net.jpg","Kuala Lumpur Bird Park",19,"Point(101.688466666 3.142433333)",0,"Malaysia","zoo","Kuala Lumpur"],

@@ -570,7 +570,7 @@
 ["Atherinopsidae",1542717,0,"Atlantic silverside.jpg","Neotropical silverside",32,"",0,"","family","Atherinopsoidei" ,"" ,""],
 ["Peters' elephantnose fish",945393,0,"Gnathonemuspetersii.jpg","Peters's elephantnose fish",32,"",0,"","species","Gnathonemus" ,"LC|least concern" ,""],
 ["Toxotes jaculatrix",1522625,0,"Toxotes jaculatrix.jpg","Banded archerfish",32,"",0,"","species","Toxotes" ,"LC|least concern" ,""],
-["Chelon ramada",46638556,0,"","Thinlip mullet",32,"",0,"","species","Chelon" ,"NT|near threatened" ,""],
+["Chelon ramada",46638556,0,"Liza ramada.jpg","Thinlip mullet",32,"",0,"","species","Chelon" ,"NT|near threatened" ,""],
 ["Monopterus albus",1336863,0,"Monopterus albus 2.jpg","Asian swamp eel",32,"",0,"","species","Monopterus" ,"LC|least concern" ,""],
 ["Esox masquinongy",917705,0,"Esox masquinongyeditcrop.jpg","Muskellunge",32,"",0,"","species","Esox" ,"LC|least concern" ,""],
 ["Dalatias licha",1321783,0,"Dalatias licha csiro-nfc.jpg","Kitefin shark",32,"",0,"","species","Dalatias" ,"VU|vulnerable" ,""],

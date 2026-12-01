@@ -40,7 +40,7 @@
 ["beefalo",176656,0,"Beefalo (21884654683).jpg","Beefalo",20,"",0,"","bovid hybrid|cattle breed|beef cattle|taxon|domestic–wild hybrid animal","domestic–wild hybrid animal"],
 ["Brown Swiss",991030,0,"Brown swiss.jpg","Brown Swiss cattle",20,"",0,"Switzerland","cattle breed",""],
 ["naked neck",990357,0,"Fekete erdélyi kopasznyakú kakas.jpg","Naked Neck",20,"",0,"Romania","chicken breed","chicken|Gallus gallus domesticus"],
-["beef cattle",1208989,0,"","Beef cattle",20,"",0,"","cattle breed","cattle"],
+["beef cattle",1208989,0,"WhiteBull.jpg","Beef cattle",20,"",0,"","cattle breed","cattle"],
 ["Guernsey cattle",890780,0,"Guernsey cattle.jpg","Guernsey cattle",19,"",0,"","cattle breed",""],
 ["Wyandotte",1085160,0,"Silver Laced trio.jpg","Wyandotte chicken",19,"",0,"United States","chicken breed",""],
 ["Danish Red cattle",1860330,0,"Rød dansk malkerace RDM.jpg","Danish Red",19,"",0,"Denmark","cattle breed",""],

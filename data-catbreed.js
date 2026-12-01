@@ -65,7 +65,7 @@
 ["California Spangled",42556,0,"Star Spangled Cat.jpg","California Spangled",18,"",0,"California","cat breed","cat|Felis catus"],
 ["Javanese",42661,0,"Javanese cat.jpg","Javanese cat",18,"",0,"Canada","cat breed",""],
 ["Nebelung",42647,0,"Nebelung Male, Aleksandr van Song de Chine.JPG","Nebelung",18,"",0,"United States","cat breed",""],
-["Dragon Li",7334,0,"","Dragon Li",17,"",0,"People's Republic of China","cat breed","cat|Felis catus"],
+["Dragon Li",7334,0,"Cat named Pipi.jpg","Dragon Li",17,"",0,"People's Republic of China","cat breed","cat|Felis catus"],
 ["Tiffanie",7986,0,"Tiffanie at cat show.jpg","Tiffanie",17,"",0,"United Kingdom","cat breed","cat|Felis catus"],
 ["Neva Masquerade",42599,0,"NevaMasqueradeFiona (cropped).jpg","Neva Masquerade",17,"",0,"Soviet Union","cat breed","cat|Felis catus"],
 ["Arabian Mau",7970,0,"Bex Arabian Mau.jpg","Arabian Mau",17,"",0,"Arabian Peninsula","cat breed","cat|Felis catus"],
@@ -74,7 +74,7 @@
 ["Oriental Longhair",2099338,0,"Solid black Javanese cat.jpg","Oriental Longhair",16,"",0,"","cat breed",""],
 ["Khao Manee",42700,0,"Khaomanee cat.jpg","Khao Manee",15,"",0,"Thailand","cat breed",""],
 ["domestic short-haired cat",12648,0,"Domestic short-haired cat.jpg","Domestic short-haired cat",15,"",0,"","cat breed","cat|Felis catus"],
-["Bambino",9667,0,"","Bambino cat",15,"",0,"United States","cat breed","cat|Felis catus"],
+["Bambino",9667,0,"Highlander cat (2010) Hugo by TAnthony.jpg","Bambino cat",15,"",0,"United States","cat breed","cat|Felis catus"],
 ["Chantilly",392693,0,"Chantilly-cat-fancy-1995 (borderless).jpg","Chantilly-Tiffany",14,"",0,"North America","cat breed",""],
 ["Lykoi Cat",16913794,0,"8-month-old male Lykoi.jpg","Lykoi",14,"",0,"United States","cat breed",""],
 ["Ojos Azules",42640,0,"Ojos Azules from the USA.jpg","Ojos Azules",14,"",0,"United States","cat breed",""],
@@ -93,6 +93,6 @@
 ["FoldEx cat",17632871,0,"Joven Gato FoldEx (\"Bebeto Del Laberinto\").jpg","Foldex cat",8,"",0,"","cat breed",""],
 ["Oregon Rex",42676,0,"","",8,"",0,"","cat breed",""],
 ["Karelian Bobtail",4214935,0,"KarelianBobtail.jpg","Karelian Bobtail",8,"",0,"Russia","cat breed",""],
-["Traditional Persian",7832303,0,"","Traditional Persian",8,"",0,"Greater Iran","cat breed",""],
+["Traditional Persian",7832303,0,"Persian in Cat Cafe.jpg","Traditional Persian",8,"",0,"Greater Iran","cat breed",""],
 ["Anatoli",42539,0,"Cat 0063.JPG","",8,"",0,"","cat breed","cat|Felis catus"]
 ];

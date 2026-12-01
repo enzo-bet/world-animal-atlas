@@ -210,7 +210,7 @@
 ["Parson Russell Terrier",38880,0,"Parson Russell Terrier.jpg","Parson Russell Terrier",26,"",0,"United Kingdom","dog breed","" ,""],
 ["Barbet",37585,0,"Chien de race Barbet.jpg","Barbet (dog breed)",26,"",0,"France","dog breed","" ,"Brockhaus and Efron Encyclopedic Dictionary"],
 ["Boerboel",37589,0,"Boerboel.jpg","Boerboel",26,"",0,"South Africa","dog breed","" ,""],
-["Korean Jindo Dog",29170,0,"","Korean Jindo",26,"",0,"South Korea","dog breed","" ,""],
+["Korean Jindo Dog",29170,0,"ARIRANG.jpg","Korean Jindo",26,"",0,"South Korea","dog breed","" ,""],
 ["Ukrainian Vivcharka",38546,0,"South Russian Ovcharka.jpg","South Russian Ovcharka",26,"",0,"Ukraine","dog breed","" ,""],
 ["mongrel",38945,0,"Poligraf Poligrafovich.JPG","Mongrel",26,"",0,"","dog type|dog breed","mixed-breed dog" ,"Encyclopædia Britannica 11th edition"],
 ["Löwchen",38027,0,"LowchenFemale.jpg","Löwchen",26,"",0,"Europe","dog breed","" ,""],
