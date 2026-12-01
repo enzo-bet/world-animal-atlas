@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real or myth? Quizzes · World Animal Atlas</title>
+<meta name="description" content="Animal quizzes: is it a real animal, a cryptid, a legend or fiction? Which lives longer? What kind of animal is this?">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+</head>
+<body data-page="quiz">
+<main>
+  <section class="hero" style="text-align:center">
+    <p class="kicker">Interactive · Quizzes</p>
+    <h1>Real or <span class="grad">myth?</span></h1>
+    <p class="lead" style="margin:0 auto">Pick a quiz. Each answer shows the right one, and your best streak is saved in this browser.</p>
+  </section>
+  <div class="quiz">
+    <div class="qkinds" id="modes"><button type="button" data-m="real" class="on">🐉 Real or myth?</button><button type="button" data-m="life">⏳ Which lives longer?</button><button type="button" data-m="group">🦎 What kind of animal?</button></div>
+    <div class="qscore"><div><b id="sc">0</b><span>score</span></div><div><b id="st">0</b><span>streak</span></div><div><b id="be">0</b><span>best streak</span></div></div>
+    <div class="qbox" id="qbox"><p class="muted">Loading…</p></div>
+    <p class="qmsg" id="msg" aria-live="polite"></p>
+    <button type="button" class="btn" id="nxt" hidden>Next question →</button>
+  </div>
+</main>
+<script src="data-index.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script>
+(function () {
+  "use strict";
+  const { KINDS, esc, first, commons, hue } = MA, $ = s => document.querySelector(s);
+  const T0 = typeof EDU_TYPES !== "undefined" ? EDU_TYPES : {};
+  const REAL = ["mammal", "bird", "reptile", "amphibian", "fish", "insect"], ALL = [...REAL, "dinosaur", "cryptid", "legend", "demon", "fictionalanimal", "monster"].filter(k => T0[k]);
+  const CAT = k => REAL.includes(k) ? "Real animal" : k === "dinosaur" ? "Real, but extinct" : k === "cryptid" ? "Cryptid (unproven)" : k === "legend" || k === "demon" ? "Legend or myth" : "Fiction";
+  const CATS = ["Real animal", "Real, but extinct", "Cryptid (unproven)", "Legend or myth", "Fiction"];
+  let mode = "real", score = 0, streak = 0, best = {}, cur = null, POOL = {};
+  try { best = JSON.parse(localStorage.getItem("wan-quiz-best") || "{}") || {}; } catch (e) {}
+  const pick = L => L[Math.floor(Math.random() * L.length)], shuffle = L => L.map(v => [Math.random(), v]).sort((a, b) => a[0] - b[0]).map(v => v[1]);
+  const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+  const pic = (k, x) => `<span class="cover" style="--h:${hue(x[0])}"><span>${KINDS[k][1]}</span><b>${esc(x[0])}</b></span>${x[3] ? `<img src="${commons(x[3], 600)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}`;
+  function q() {
+    $("#msg").textContent = ""; $("#nxt").hidden = true;
+    if (mode === "real") {
+      const k = pick(ALL), x = pick((POOL[k] || []).slice(0, 150)); cur = { ans: CAT(k), item: [k, x], why: `${cap(MA.nm(x))}: ${CAT(k).toLowerCase()} (${KINDS[k][0].toLowerCase()}).` };
+      $("#qbox").innerHTML = `<p class="qq">Is <b>${esc(cap(MA.nm(x)))}</b> real?</p><div class="qwhere qhide">${pic(k, x)}</div><div class="qopts qopts5">${CATS.map(c => `<button type="button" class="qopt" data-v="${c}">${c}</button>`).join("")}</div>`;
+    } else if (mode === "life") {
+      const L = REAL.flatMap(k => (POOL[k] || []).filter(x => x[7] > .05 && x[7] < 520).map(x => [k, x])); let a = pick(L), b = pick(L), n = 0;
+      while ((a[1][1] === b[1][1] || Math.abs(a[1][7] - b[1][7]) < 2) && n++ < 300) b = pick(L);
+      const t = a[1][7] > b[1][7] ? a : b; cur = { ans: String(t[1][1]), item: t, why: `${cap(MA.nm(t[1]))} can live about ${Math.round(t[1][7])} years; the other about ${Math.round((t === a ? b : a)[1][7])}.` };
+      $("#qbox").innerHTML = `<p class="qq">Which <b>lives longer</b>?</p><div class="qpair2">${[a, b].map(([k, x]) => `<button type="button" class="qopt qcard2" data-v="${x[1]}">${pic(k, x)}<span class="qinfo"><b>${esc(cap(MA.nm(x)))}</b><small>${KINDS[k][0]}</small></span></button>`).join("")}</div>`;
+    } else {
+      const k = pick(REAL), L = (POOL[k] || []).filter(x => x[3] && !/\.svg$/i.test(x[3])), x = pick(L.slice(0, 200));
+      cur = { ans: k, item: [k, x], why: `${cap(MA.nm(x))} is one of the ${KINDS[k][0].toLowerCase()}.` };
+      $("#qbox").innerHTML = `<p class="qq">What kind of animal is this?</p><div class="qwhere"><img src="${commons(x[3], 600)}" alt="" referrerpolicy="no-referrer"></div><div class="qopts qopts3">${REAL.filter(r => T0[r]).map(r => `<button type="button" class="qopt" data-v="${r}">${KINDS[r][1]} ${KINDS[r][0]}</button>`).join("")}</div>`;
+    }
+  }
+  $("#qbox").addEventListener("click", e => {
+    const b = e.target.closest(".qopt"); if (!b || b.disabled) return;
+    const ok = b.dataset.v === cur.ans;
+    document.querySelectorAll(".qopt").forEach(o => { o.disabled = true; if (o.dataset.v === cur.ans) o.classList.add("right"); else if (o === b) o.classList.add("wrong"); });
+    const h = document.querySelector(".qhide"); if (h) h.classList.remove("qhide");
+    if (ok) { score++; streak++; if (streak > (best[mode] || 0)) { best[mode] = streak; try { localStorage.setItem("wan-quiz-best", JSON.stringify(best)); } catch (e) {} } } else streak = 0;
+    $("#sc").textContent = score; $("#st").textContent = streak; $("#be").textContent = best[mode] || 0;
+    $("#msg").innerHTML = (ok ? "✅ Right! " : "❌ Not quite. ") + esc(cur.why) + ` <a href="#" id="learn">Learn more</a>`;
+    $("#nxt").hidden = false; $("#nxt").focus();
+  });
+  $("#msg").addEventListener("click", e => { if (e.target.id === "learn") { e.preventDefault(); MA.detail(cur.item[0], cur.item[1]); } });
+  $("#nxt").onclick = q;
+  $("#modes").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; mode = b.dataset.m; streak = 0; $("#st").textContent = 0; $("#be").textContent = best[mode] || 0;
+    document.querySelectorAll("#modes button").forEach(x => x.classList.toggle("on", x === b)); q(); });
+  $("#be").textContent = best[mode] || 0;
+  Promise.all(ALL.map(MA.loadKind)).then(() => { ALL.forEach(k => POOL[k] = (EDU[k] || []).slice(0, 500)); q(); });
+})();
+</script>
+<script src="chat.js" data-site="World Animal Atlas" defer></script>
+<script src="atlas-links.js" data-site="animal" defer></script>
+</body>
+</html>

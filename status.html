@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Endangered animals · World Animal Atlas</title>
+<meta name="description" content="Every animal in the atlas by its IUCN Red List conservation status: least concern, near threatened, vulnerable, endangered, critically endangered, extinct in the wild and extinct.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+</head>
+<body data-page="status">
+<main>
+  <section class="hero">
+    <p class="kicker">Interactive</p>
+    <h1>How endangered <span class="grad">are they?</span></h1>
+    <p class="lead">The IUCN Red List ranks how close each species is to extinction. Click a level to see the animals in it, or pick a group. The bar shows how the animals in the atlas are spread across the levels.</p>
+  </section>
+  <div class="toolbar"><div class="seg" id="sgroups"></div></div>
+  <div class="st-bar" id="sbar"></div>
+  <div class="st-levels" id="slevels"></div>
+  <p class="count" id="scount"></p>
+  <div class="grid" id="sgrid"></div>
+  <p style="text-align:center;margin-top:18px"><button type="button" class="btn" id="smore" hidden>Show more</button></p>
+  <p class="muted" style="font-size:12.5px;margin-top:16px">Status from Wikidata, which follows the IUCN Red List; check the Red List itself for the latest assessment. Animals with no recorded status are not counted.</p>
+</main>
+<script src="data-index.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script>
+(function () {
+  "use strict";
+  const { KINDS, card, esc } = MA, $ = s => document.querySelector(s);
+  // IUCN levels, from safest to gone
+  const LV = [["LC", "Least concern", /least concern/i], ["NT", "Near threatened", /near threatened/i], ["VU", "Vulnerable", /^vulnerable/i], ["EN", "Endangered", /^endangered/i],
+    ["CR", "Critically endangered", /critically endangered/i], ["EW", "Extinct in the wild", /extinct in the wild/i], ["EX", "Extinct", /^extinct( species)?$/i], ["DD", "Data deficient", /data deficient/i]];
+  const KS = ["mammal", "bird", "reptile", "amphibian", "fish", "insect", "spider", "seacreature"].filter(k => typeof EDU_TYPES !== "undefined" && EDU_TYPES[k]);
+  let all = [], grp = "*", lv = "EN", limit = 60;
+  const levelOf = x => { const s = (x[11] || "").split("|"); for (const [c, , rx] of LV) if (s.some(v => rx.test(v))) return c; return null; };
+  function render() {
+    const L = all.filter(a => grp === "*" || a.k === grp), n = L.length || 1, cnt = c => L.filter(a => a.s === c).length;
+    $("#sbar").innerHTML = LV.filter(l => cnt(l[0])).map(([c, name]) => `<button type="button" class="st-${c}${c === lv ? " on" : ""}" data-l="${c}" style="flex:${cnt(c)}" title="${name}: ${cnt(c)}"><span>${cnt(c) / n > .05 ? c : ""}</span></button>`).join("");
+    $("#slevels").innerHTML = LV.map(([c, name]) => `<button type="button" class="st-${c}${c === lv ? " on" : ""}" data-l="${c}"><i></i><b>${name}</b><small>${cnt(c).toLocaleString("en")}</small></button>`).join("");
+    const M = L.filter(a => a.s === lv).sort((a, b) => b.x[5] - a.x[5]);
+    $("#scount").textContent = `${M.length.toLocaleString("en")} ${LV.find(l => l[0] === lv)[1].toLowerCase()} animals` + (grp !== "*" ? ` among ${KINDS[grp][0].toLowerCase()}` : "");
+    $("#sgrid").innerHTML = M.slice(0, limit).map(a => card(a.k, a.x)).join("") || "<p class='muted'>None recorded at this level.</p>";
+    $("#smore").hidden = M.length <= limit;
+  }
+  $("#sgroups").innerHTML = `<button type="button" data-g="*" class="on">All animals</button>` + KS.map(k => `<button type="button" data-g="${k}">${KINDS[k][1]} ${esc(KINDS[k][0])}</button>`).join("");
+  $("#sgroups").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; grp = b.dataset.g; limit = 60; document.querySelectorAll("#sgroups button").forEach(x => x.classList.toggle("on", x === b)); render(); });
+  [$("#sbar"), $("#slevels")].forEach(el => el.addEventListener("click", e => { const b = e.target.closest("[data-l]"); if (!b) return; lv = b.dataset.l; limit = 60; render(); }));
+  $("#smore").onclick = () => { limit += 60; render(); };
+  Promise.all(KS.map(MA.loadKind)).then(() => { KS.forEach(k => (EDU[k] || []).forEach(x => { const s = levelOf(x); if (s) all.push({ k, x, s }); })); render(); });
+})();
+</script>
+<script src="chat.js" data-site="World Animal Atlas" defer></script>
+<script src="atlas-links.js" data-site="animal" defer></script>
+</body>
+</html>
