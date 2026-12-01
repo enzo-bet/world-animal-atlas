@@ -12,7 +12,8 @@
     individual: "Famous individual animals, from Laika the space dog to Dolly the sheep.", zoo: "Zoos, safari parks and public aquariums.", mascot: "Mascots, many of them animals.",
     cryptid: "Creatures some people believe in but science has not confirmed: Bigfoot, the Loch Ness Monster, the Yeti and more.", legend: "Dragons, griffins, unicorns, giants, fairies, sea monsters and other legendary creatures.",
     demon: "Demons and spirits from religion and folklore.", fictionalanimal: "Animal characters from books, films, cartoons and games.", monster: "Monsters, kaiju, aliens and other creatures from fiction.", pokemon: "Pokémon species."
-  };document.body.dataset.page = kind;
+  };
+  document.body.dataset.page = kind;
   document.title = T.n + " · World Animal Atlas";
   $("#bhero").style.setProperty("--c", K[2]);
   $("#bkick").textContent = K[1] + " " + K[3]; $("#btitle").textContent = T.n; $("#blead").textContent = LEADS[kind] || "";
