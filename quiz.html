@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Real or myth? Quizzes · World Animal Atlas</title>
+<title>Quizzes · World Animal Atlas</title>
 <meta name="description" content="Animal quizzes: is it a real animal, a cryptid, a legend or fiction? Which lives longer? What kind of animal is this?">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,11 +15,11 @@
 <main>
   <section class="hero" style="text-align:center">
     <p class="kicker">Interactive · Quizzes</p>
-    <h1>Real or <span class="grad">myth?</span></h1>
-    <p class="lead" style="margin:0 auto">Pick a quiz. Each answer shows the right one, and your best streak is saved in this browser.</p>
+    <h1>Animal <span class="grad">quizzes</span></h1>
+    <p class="lead" style="margin:0 auto">Pick a quiz. (For dragons and cryptids, try the <a href="https://world-myth-atlas.vercel.app/quiz.html">myth quizzes</a>.) Each answer shows the right one, and your best streak is saved in this browser.</p>
   </section>
   <div class="quiz">
-    <div class="qkinds" id="modes"><button type="button" data-m="real" class="on">🐉 Real or myth?</button><button type="button" data-m="life">⏳ Which lives longer?</button><button type="button" data-m="group">🦎 What kind of animal?</button></div>
+    <div class="qkinds" id="modes"><button type="button" data-m="real" class="on">🐭 Real or fiction?</button><button type="button" data-m="life">⏳ Which lives longer?</button><button type="button" data-m="group">🦎 What kind of animal?</button></div>
     <div class="qscore"><div><b id="sc">0</b><span>score</span></div><div><b id="st">0</b><span>streak</span></div><div><b id="be">0</b><span>best streak</span></div></div>
     <div class="qbox" id="qbox"><p class="muted">Loading…</p></div>
     <p class="qmsg" id="msg" aria-live="polite"></p>
@@ -36,7 +36,7 @@
   const T0 = typeof EDU_TYPES !== "undefined" ? EDU_TYPES : {};
   const REAL = ["mammal", "bird", "reptile", "amphibian", "fish", "insect"], ALL = [...REAL, "dinosaur", "cryptid", "legend", "demon", "fictionalanimal", "monster"].filter(k => T0[k]);
   const CAT = k => REAL.includes(k) ? "Real animal" : k === "dinosaur" ? "Real, but extinct" : k === "cryptid" ? "Cryptid (unproven)" : k === "legend" || k === "demon" ? "Legend or myth" : "Fiction";
-  const CATS = ["Real animal", "Real, but extinct", "Cryptid (unproven)", "Legend or myth", "Fiction"];
+  const CATS = ["Real animal", "Real, but extinct", "Cryptid (unproven)", "Legend or myth", "Fiction"].filter(c => ALL.some(k => CAT(k) === c));
   let mode = "real", score = 0, streak = 0, best = {}, cur = null, POOL = {};
   try { best = JSON.parse(localStorage.getItem("wan-quiz-best") || "{}") || {}; } catch (e) {}
   const pick = L => L[Math.floor(Math.random() * L.length)], shuffle = L => L.map(v => [Math.random(), v]).sort((a, b) => a[0] - b[0]).map(v => v[1]);
@@ -44,6 +44,7 @@
   const pic = (k, x) => `<span class="cover" style="--h:${hue(x[0])}"><span>${KINDS[k][1]}</span><b>${esc(x[0])}</b></span>${x[3] ? `<img src="${commons(x[3], 600)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}`;
   function q() {
     $("#msg").textContent = ""; $("#nxt").hidden = true;
+    if (mode === "real" && CATS.length < 2) { $("#qbox").innerHTML = "<p class='muted'>This quiz needs lists that are still being added. Try another quiz for now.</p>"; return; }
     if (mode === "real") {
       const k = pick(ALL), x = pick((POOL[k] || []).slice(0, 150)); cur = { ans: CAT(k), item: [k, x], why: `${cap(MA.nm(x))}: ${CAT(k).toLowerCase()} (${KINDS[k][0].toLowerCase()}).` };
       $("#qbox").innerHTML = `<p class="qq">Is <b>${esc(cap(MA.nm(x)))}</b> real?</p><div class="qwhere qhide">${pic(k, x)}</div><div class="qopts qopts5">${CATS.map(c => `<button type="button" class="qopt" data-v="${c}">${c}</button>`).join("")}</div>`;

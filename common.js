@@ -11,12 +11,11 @@
     dinosaur: ["Dinosaurs", "🦖", "#e8b96b", "Prehistoric"],
     dogbreed: ["Dog breeds", "🐕", "#e0a96d", "Pets"], catbreed: ["Cat breeds", "🐈", "#ffcf5c", "Pets"], horsebreed: ["Horse breeds", "🐎", "#c9a77f", "Pets"], farmbreed: ["Farm animal breeds", "🐄", "#b6e36b", "Pets"],
     individual: ["Famous animals", "🏅", "#ff9fd8", "Famous"], zoo: ["Zoos and aquariums", "🦓", "#5ee0d0", "Famous"], mascot: ["Mascots", "🎽", "#ff7a8a", "Famous"],
-    cryptid: ["Cryptids", "👣", "#9fb7d9", "Myth"], legend: ["Legendary creatures", "🐉", "#ff5d73", "Myth"], demon: ["Demons and spirits", "👹", "#b28bff", "Myth"],
     fictionalanimal: ["Fictional animals", "🐭", "#ffb3d9", "Fiction"], monster: ["Monsters and creatures", "👾", "#a477ff", "Fiction"], pokemon: ["Pokémon", "⚡", "#ffd84d", "Fiction"]
   };
-  const GROUPS = ["Animals", "Water", "Bugs", "Prehistoric", "Pets", "Famous", "Myth", "Fiction"];
-  const GICON = { Animals: "🦁", Water: "🐋", Bugs: "🦋", Prehistoric: "🦖", Pets: "🐾", Famous: "🏅", Myth: "🐉", Fiction: "👾" };
-  const GNAME = { Animals: "Mammals, birds, reptiles and amphibians", Water: "Life in the water", Bugs: "Insects and spiders", Prehistoric: "Dinosaurs", Pets: "Pets and breeds", Famous: "Famous animals and zoos", Myth: "Cryptids, legends and demons", Fiction: "Fictional animals and monsters" };
+  const GROUPS = ["Animals", "Water", "Bugs", "Prehistoric", "Pets", "Famous", "Fiction"];
+  const GICON = { Animals: "🦁", Water: "🐋", Bugs: "🦋", Prehistoric: "🦖", Pets: "🐾", Famous: "🏅", Fiction: "👾" };
+  const GNAME = { Animals: "Mammals, birds, reptiles and amphibians", Water: "Life in the water", Bugs: "Insects and spiders", Prehistoric: "Dinosaurs", Pets: "Pets and breeds", Famous: "Famous animals and zoos", Fiction: "Fictional animals and monsters" };
   const NUM = { mammal: ["Lifespan", " years"], bird: ["Lifespan", " years"], reptile: ["Lifespan", " years"], amphibian: ["Lifespan", " years"], fish: ["Lifespan", " years"] };
   const numTxt = (k, v) => NUM[k] ? (v < 20 && v % 1 ? (+v).toFixed(1) : Math.round(v).toLocaleString("en")) + NUM[k][1] : "";
   const flag = cc => /^[A-Z]{2}$/.test(cc || "") ? String.fromCodePoint(...[...cc].map(ch => 127397 + ch.charCodeAt(0))) : "";
@@ -124,7 +123,7 @@
   window.MA = { nm, GNAME, NUM, numTxt, flag, clean, esc, hue, KINDS, GROUPS, GICON, card, detail, commons, fmtN, first, yearTxt, open, loadKind, surprise, mathHtml, isMath };
 
   const page = document.body.dataset.page;
-  const EXTRA = [["status.html", "🛡️ Endangered animals", "status"], ["lifespan.html", "⏳ Lifespans", "lifespan"], ["map.html", "🗺️ Zoos map", "map"], ["quiz.html", "❓ Real or myth? quiz", "quiz"], ["learn-online.html", "🌐 Learn online", "online"]];
+  const EXTRA = [["status.html", "🛡️ Endangered animals", "status"], ["lifespan.html", "⏳ Lifespans", "lifespan"], ["map.html", "🗺️ Zoos map", "map"], ["quiz.html", "❓ Real or myth? quiz", "quiz"], ["learn-online.html", "🌐 Learn online", "online"], ["https://world-myth-atlas.vercel.app/", "🐉 Cryptids and legends (Myth Atlas)", "myth"]];
   document.body.insertAdjacentHTML("afterbegin", `<header class="site"><a class="logo" href="index.html"><img src="logo.svg" alt="" width="40" height="40"> WORLD ANIMAL <b>ATLAS</b></a>
     <nav><a class="nav-link${page === "home" ? " on" : ""}" href="index.html">Home</a>
       <span class="nav-g"><a class="nav-link${KINDS[page] ? " on" : ""}" href="index.html#groups">🐾 Animals</a><span class="nav-menu mega">${GROUPS.map(g => `<div><a class="mg" href="index.html#g-${g}">${GICON[g]} ${GNAME[g]}</a>${Object.entries(KINDS).filter(([, v]) => v[3] === g).map(([k, v]) => `<a href="browse.html?kind=${k}">${v[0]}</a>`).join("")}</div>`).join("")}</span></span>

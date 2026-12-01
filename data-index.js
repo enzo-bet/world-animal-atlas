@@ -12,8 +12,5 @@ const EDU_TYPES = {
   horsebreed: { n: "Horse breeds", count: 164, min: 10, person: 0, f: ["Group"] },
   farmbreed: { n: "Farm animal breeds", count: 134, min: 10, person: 0, f: ["Group"] },
   individual: { n: "Famous animals", count: 484, min: 6, person: 0, f: ["Owner", "Known for"] },
-  zoo: { n: "Zoos and aquariums", count: 136, min: 12, person: 0, f: ["City"] },
-  cryptid: { n: "Cryptids", count: 68, min: 4, person: 0, f: ["Region", "From"] },
-  legend: { n: "Legendary creatures", count: 229, min: 8, person: 0, f: ["From", "Culture"] },
-  demon: { n: "Demons and spirits", count: 73, min: 10, person: 0, f: ["From", "Religion"] }
+  zoo: { n: "Zoos and aquariums", count: 136, min: 12, person: 0, f: ["City"] }
 };
