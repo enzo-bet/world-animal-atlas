@@ -27,7 +27,7 @@
   const clean = s => (s || "").split("|").filter(v => v && !/^list of /i.test(v)).join("|");
   const first = s => clean(s).split("|")[0];
   // many animals only have their Latin name as a label: show the English Wikipedia title instead (Balaenoptera musculus -> Blue whale)
-  const nm = x => (x[4] && /^[A-Z][a-z]+ [a-z]+$/.test(x[0]) && x[4] !== x[0]) ? x[4].replace(/ \([^)]*\)$/, "") : x[0];
+  const nm = x => (x[4] && (/^[A-Z][a-z]+ [a-z]+$/.test(x[0]) || /^[A-Z][a-z]+(idae|inae|aceae|oideae|ales|oidea|formes|phyta|mycetes|opsida)$/.test(x[0])) && x[4] !== x[0]) ? x[4].replace(/ \([^)]*\)$/, "") : x[0];
   // item: [name, qid, year, picture, enwiki, languages, extra (formula / atomic number / code), number (speakers), country or region, field, field1, field2, ...]
   const isMath = s => typeof s === "string" && s.startsWith("<math");
   // formulas are already cleaned to maths tags when the data is built; this makes sure nothing else gets in
@@ -60,14 +60,17 @@
     if (isMath(x[6])) return `<span class="cover fcover" style="--h:${hue(x[0])}"><span class="fm">${mathHtml(x[6], true)}</span><b>${esc(nm(x))}</b></span>`;
     return `<span class="cover" style="--h:${hue(x[0])}"><span>${K[1]}</span><b>${esc(nm(x))}</b><small>${esc(first(x[9]) || K[0])}</small></span>`;
   }
-  function card(k, x, rank) {
+  // badge on animal cards: the IUCN Red List status, colour-coded
+  const STATUS = [["CR", /critically endangered/i], ["EW", /extinct in the wild/i], ["EX", /^extinct( species)?$/i], ["EN", /^endangered/i], ["VU", /^vulnerable/i], ["NT", /near threatened/i], ["LC", /least concern/i]];
+  const STNAME = { LC: "Least concern", NT: "Near threatened", VU: "Vulnerable", EN: "Endangered", CR: "Critically endangered", EW: "Extinct in the wild", EX: "Extinct" };
+  const badge = (k, x) => { if (!["mammal", "bird", "reptile", "amphibian", "fish", "insect", "spider", "seacreature"].includes(k)) return ""; const s = (x[11] || "").split("|"); const hit = STATUS.find(([, rx]) => s.some(v => rx.test(v))); return hit ? `<span class="sbadge st-${hit[0]}" title="${STNAME[hit[0]]}">${hit[0]}</span>` : ""; };  function card(k, x, rank) {
     const K = KINDS[k], info = T()[k] || {}, person = info.person;
     const showPic = x[3] && !(k === "element");
     const pic = showPic ? `<img src="${commons(x[3])}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
     const meta = [first(x[10]), first(x[9]), first(x[8]), NUM[k] && x[7] ? numTxt(k, x[7]) : ""].filter((v, i, a) => v && a.indexOf(v) === i).slice(0, 2).map(esc).join(" · ");
     return `<article class="card k-${k}${person ? " person" : ""}${isMath(x[6]) ? " hasf" : ""}" data-k="${k}" data-q="${x[1]}" tabindex="0" role="button" aria-label="${esc(nm(x))}: more details">
       <div class="pic">${cover(k, x)}${pic}${isMath(x[6]) && pic ? `<span class="fbadge">${mathHtml(x[6])}</span>` : ""}
-        ${rank ? `<span class="rank">#${rank}</span>` : ""}${x[2] ? `<span class="yr">${yearTxt(x[2])}</span>` : ""}</div>
+        ${badge(k, x)}${rank ? `<span class="rank">#${rank}</span>` : ""}${x[2] ? `<span class="yr">${yearTxt(x[2])}</span>` : ""}</div>
       <div class="body"><h3>${esc(nm(x))}</h3><p class="meta">${meta || "&nbsp;"}</p></div></article>`;
   }
   // a short explanation from Wikipedia, loaded when the window opens
@@ -128,6 +131,8 @@
       <span class="nav-g"><a class="nav-link nav-disc${EXTRA.some(e => e[2] === page) ? " on" : ""}" href="formulas.html">✨ Learn</a><span class="nav-menu">${EXTRA.map(e => `<a href="${e[0]}">${e[1]}</a>`).join("")}<a href="#" data-surprise>🎲 Surprise me</a></span></span>
       <a class="nav-link${page === "about" ? " on" : ""}" href="about.html">About</a></nav>
     <button type="button" class="surprise" data-surprise title="Open a random entry">🎲 <span>Surprise me</span></button></header>`);
+  document.body.insertAdjacentHTML("beforeend", `<button type="button" class="totop" id="totop" aria-label="Back to top" hidden>↑</button>`);
+  const tt = document.getElementById("totop"); tt.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" }); window.addEventListener("scroll", () => { tt.hidden = window.scrollY < 900; }, { passive: true });
   document.body.insertAdjacentHTML("beforeend", `<footer class="site"><div class="fgrid">
     <div><a class="logo" href="index.html"><img src="logo.svg" alt="" width="40" height="40"> WORLD ANIMAL <b>ATLAS</b></a><p>A free guide to the world's animals, from mammals to insects and dinosaurs, plus pets, famous animals, cryptids, legendary creatures, fictional animals and monsters.</p></div>
     ${GROUPS.map(g => `<div><h4>${GNAME[g]}</h4>${Object.entries(KINDS).filter(([, v]) => v[3] === g).map(([k, v]) => `<a href="browse.html?kind=${k}">${v[0]}</a>`).join("")}</div>`).join("")}
