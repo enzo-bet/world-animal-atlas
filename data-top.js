@@ -32,5 +32,21 @@ window.EDU_TOP = {
 ["Picidae",25439,0,"Dendrocopos major01.jpg","Woodpecker",135,"",0,"","family","Piciformes" ,"" ,""],
 ["mallard",25348,0,"Male mallard3.jpg","Mallard",134,"",0,"","species","Anas" ,"LC|least concern" ,""],
 ["Eurasian Magpie",25307,0,"Eurasian magpie 2024 03 03 02.jpg","Eurasian magpie",134,"",0,"","species","Pica" ,"least concern|LC" ,""]
+  ],
+  "reptile": [
+["bird",5113,0,"Bird Diversity 2011.png","Bird",295,"",0,"","class","Ornithurae" ,"" ,""],
+["dinosaur",430,0,"Various dinosaurs2.png","Dinosaur",199,"",0,"","clade","Dracohors" ,"" ,""],
+["Testudines",223044,0,"Hawaii turtle 2.JPG","Turtle",175,"",0,"","order","Archosauromorpha|Perichelydia" ,"" ,""],
+["Lacertilia",15879,0,"Haeckel Lacertilia.jpg","Lizard",152,"",0,"","suborder","Squamata" ,"" ,""],
+["Crocodylidae",43169,0,"Crocodile Crocodylus-porosus amk.jpg","Crocodile",128,"",0,"","family","Crocodyloidea" ,"" ,""],
+["chameleon",37686,0,"Bradypodion pumilum Cape chameleon female IMG 1767 (cropped).jpg","Chameleon",125,"",0,"","family","Iguania|Acrodonta" ,"" ,""],
+["Crocodilia",25363,0,"Crocodylus acutus jalisco mexico.jpg","Crocodylia",113,"",0,"","order","Eusuchia" ,"" ,""],
+["Komodo dragon",4504,0,"Varan komodský 3.jpg","Komodo dragon",102,"",30,"Indonesia","species","Varanus" ,"EN|endangered" ,"Indonesia"],
+["Testudinidae",46360,0,"Testudo graeca.jpg","Tortoise",101,"",0,"","family","Testudinoidea" ,"" ,""],
+["Squamata",122422,0,"Anole and snake.jpg","Squamata",91,"",0,"","order","Lepidosauria" ,"" ,""],
+["adder",192056,0,"Benny Trapp Vipera berus.jpg","Adder",90,"",10,"","species","Vipera|vipers" ,"LC|least concern" ,""],
+["Alligator",530397,0,"Two american alligators.jpg","Alligator",87,"",0,"","genus","Alligatorinae" ,"" ,""],
+["viper",163656,0,"Aspisviper 01.jpg","Viper",84,"",0,"","family","Caenophidia" ,"" ,""],
+["Crocodylus porosus",182599,0,"Laurie's crocodile in the garden.jpg","Saltwater crocodile",83,"",0,"","species","Crocodylus" ,"LC|least concern" ,""]
   ]
 };
