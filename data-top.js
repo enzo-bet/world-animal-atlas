@@ -48,5 +48,37 @@ window.EDU_TOP = {
 ["Alligator",530397,0,"Two american alligators.jpg","Alligator",87,"",0,"","genus","Alligatorinae" ,"" ,""],
 ["viper",163656,0,"Aspisviper 01.jpg","Viper",84,"",0,"","family","Caenophidia" ,"" ,""],
 ["Crocodylus porosus",182599,0,"Laurie's crocodile in the garden.jpg","Saltwater crocodile",83,"",0,"","species","Crocodylus" ,"LC|least concern" ,""]
+  ],
+  "amphibian": [
+["Anura",53636,0,"Australia green tree frog (Litoria caerulea) crop.jpg","Frog",182,"",0,"","order","Amphibia|Salientia" ,"" ,""],
+["Caudata",53663,0,"Salamandra salamandra MHNT 1.jpg","Salamander",95,"",0,"","order","Amphibia|Batrachia|Caudata" ,"" ,""],
+["axolotl",22718,0,"Ambystoma mexicanum Natural History Museum University of Pisa (cropped).jpg","Axolotl",81,"",0,"","species","Ambystoma" ,"critically endangered|CR" ,""],
+["Bufonidae",55372,0,"Bufo periglenes1.jpg","True toad",79,"",0,"","family","Hyloidea" ,"" ,""],
+["fire salamander",26395,0,"Саламандра.JPG","Fire salamander",72,"",0,"","species","Salamandra" ,"VU|vulnerable" ,""],
+["Ranidae",6408,0,"RanaTemporaria.jpg","Ranidae",72,"",0,"","family","Ranoidea" ,"" ,""],
+["common toad",146375,0,"Kärnkonn Kõrvemaal. 2015. aasta mai..jpg","Common toad",71,"",0,"","species","Bufo" ,"LC|least concern" ,""],
+["Caecilian",4758,0,"Syphonops annulatus (130495523).jpg","Caecilian",66,"",0,"","order","Amphibia|Lissamphibia|Apoda" ,"" ,""],
+["Rana",72738,0,"Rana aurora Fern Canyon.jpg","Rana (genus)",61,"",0,"","genus","Ranidae" ,"" ,""],
+["Common frog",27465,0,"Rana temporaria at Muhalnitsa, Botevgrad (01.03.2019) 01.jpg","Common frog",61,"",0,"","species","Rana" ,"LC|least concern" ,""],
+["Hylidae",53696,0,"Laubfrosch (Hyla arborea).jpg","Hylidae",57,"",0,"","family","Anura|Hyloidea" ,"" ,""],
+["olm",15856,0,"Proteus anguinus Postojnska Jama Slovenija.jpg","Olm",57,"",0,"","species","Proteus" ,"VU|vulnerable" ,""],
+["marsh frog",319393,0,"Seefrosch.JPG","Marsh frog",56,"",0,"","species","Pelophylax" ,"LC|least concern" ,""],
+["Salamandridae",319469,0,"Notophthalmus viridescensPCCA20040816-3983A.jpg","Salamandridae",56,"",0,"","family","Caudata|Salamandroidea" ,"" ,""]
+  ],
+  "fish": [
+["Selachimorpha",7372,0,"Great white shark south africa.jpg","Shark",177,"",0,"","superorder","Neoselachii" ,"" ,""],
+["goldfish",123141,0,"Goudvis.png","Goldfish",110,"",0,"","species","Carassius" ,"LC|least concern" ,""],
+["great white shark",129026,0,"Carcharodon carcharias.jpg","Great white shark",107,"",73,"","species","Carcharodon" ,"VU|vulnerable" ,""],
+["Cyprinus carpio",81110,0,"Six koi.jpg","Common carp",102,"",0,"","species","Cyprinus" ,"LC|least concern" ,""],
+["Hippocampus",74363,0,"Hippocampus hippocampus (on Ascophyllum nodosum).jpg","Seahorse",102,"",0,"","genus","Hippocampinae" ,"" ,""],
+["Anguilliformes",128685,0,"Anguillarostratakils.jpg","Eel",97,"",0,"","order","Teleostei" ,"" ,""],
+["whale shark",80378,0,"Whale shark Georgia aquarium.jpg","Whale shark",95,"",0,"","species","Rhincodon" ,"EN|endangered" ,""],
+["pike",165278,0,"Hecht.jpg","Northern pike",95,"",7,"","species","Esox" ,"LC|least concern" ,""],
+["Batomorphi",6495741,0,"Raja clavata (BPNS).jpg","Batomorphi",88,"",0,"","superorder","Neoselachii" ,"" ,""],
+["wels catfish",159323,0,"Silurus glanis 02.jpg","Wels catfish",83,"",0,"","species","Silurus" ,"LC|least concern" ,""],
+["swordfish",164327,0,"Xiphias gladius 23056964.jpg","Swordfish",83,"",0,"","species","Xiphias" ,"NT|near threatened" ,""],
+["European eel",26387,0,"Anguillidae Anguilla anguilla 1.jpg","European eel",81,"",0,"","species","Anguilla" ,"CR|critically endangered" ,""],
+["Exocoetidae",183686,0,"Cheilopogon melanurusPCCA20070623-3956B.jpg","Flying fish",81,"",0,"","family","Beloniformes|Exocoetoidea" ,"" ,""],
+["Poecilia reticulata",178202,0,"Guppy coppia gialla.jpg","Guppy",80,"",0,"","species","Poecilia" ,"least concern|LC" ,""]
   ]
 };
