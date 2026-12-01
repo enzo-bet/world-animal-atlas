@@ -80,5 +80,37 @@ window.EDU_TOP = {
 ["European eel",26387,0,"Anguillidae Anguilla anguilla 1.jpg","European eel",81,"",0,"","species","Anguilla" ,"CR|critically endangered" ,""],
 ["Exocoetidae",183686,0,"Cheilopogon melanurusPCCA20070623-3956B.jpg","Flying fish",81,"",0,"","family","Beloniformes|Exocoetoidea" ,"" ,""],
 ["Poecilia reticulata",178202,0,"Guppy coppia gialla.jpg","Guppy",80,"",0,"","species","Poecilia" ,"least concern|LC" ,""]
+  ],
+  "seacreature": [
+["Brachyura",40802,0,"Goneplax rhomboides 2.jpg","Brachyura",143,"",0,"","infraorder","Pleocyemata" ,"" ,""],
+["Octopoda",40152,0,"Octopus2.jpg","Octopus",119,"",0,"","order","Octopodiformes" ,"" ,""],
+["Gastropoda",4867740,0,"Helix pomatia june01.JPG","Gastropod",108,"",0,"","class","Mollusca" ,"" ,""],
+["Teuthida",81900,0,"Mastigoteuthis flammea.jpg","Squid",98,"",0,"","order","Decapodiformes" ,"" ,""],
+["Bivalvia",25368,0,"Bivalvia.jpg","Bivalvia",94,"",0,"","class","Mollusca" ,"" ,""],
+["Cephalopod",128257,0,"Squid komodo.jpg","Cephalopod",91,"",0,"","class","Conchifera" ,"" ,""],
+["Decapoda",4610,0,"Haeckel Decapoda.jpg","Decapod",84,"",0,"","order","Eucarida" ,"" ,""],
+["Nephropidae",1038113,0,"Homarus gammarus(01).jpg","Lobster",81,"",0,"","family","Nephropoidea|Astacidea" ,"" ,""],
+["Caridea",80117,0,"Coonstripe shrimp.jpg","Caridea",80,"",0,"","infraorder","Pleocyemata" ,"" ,""],
+["Sepiida",184479,0,"Sepia officinalis (aquarium).jpg","Sepiida",74,"",0,"","order","Decapodiformes" ,"" ,""],
+["Euphausiacea",29498,0,"Meganyctiphanes norvegica1.jpg","Krill",74,"",0,"","order","Eucarida" ,"" ,""],
+["Isopoda",206338,0,"Eurydice pulchra.jpg","Isopoda",68,"",0,"","order","Peracarida" ,"" ,""],
+["Malacostraca",182978,0,"Eoph MagelaT site2.jpg","Malacostraca",62,"",0,"","class","Multicrustacea" ,"" ,""],
+["Polyplacophora",188906,0,"Tonicella lineata 1.jpg","Chiton",59,"",0,"","class","Mollusca" ,"" ,""]
+  ],
+  "spider": [
+["Araneae",1357,0,"Spiders Diversity.jpg","Spider",210,"",0,"","order","Arachnida|Tetrapulmonata|Araneida" ,"" ,""],
+["scorpion",19125,0,"Black scorpion.jpg","Scorpion",151,"",0,"","order","Arachnopulmonata" ,"" ,""],
+["Ixodida",10304508,0,"Adult deer tick.jpg","Tick",98,"",0,"","order","Parasitiformes" ,"" ,""],
+["Acari",19137,0,"Peacock mite, Tuckerella sp.jpg","Acari",90,"",0,"","subclass","Arachnida" ,"" ,""],
+["Theraphosidae",213383,0,"Brachypelma edit.jpg","Tarantula",85,"",0,"","family","Theraphosoidea" ,"" ,""],
+["Opiliones",19116,0,"Opiliones harvestman.jpg","Opiliones",74,"",0,"","order","Arachnida" ,"" ,""],
+["Solifugae",19126,0,"Sunspider.jpg","Solifugae",66,"",0,"","order","Dromopoda|Arachnida" ,"" ,""],
+["Araneus diadematus",337509,0,"Araneus diadematus, male (37101899151).jpg","Araneus diadematus",60,"",0,"","species","Araneus" ,"" ,""],
+["Pseudoscorpiones",19119,0,"Neopseudogarypus scutellatus.jpg","Pseudoscorpion",58,"",0,"","order","Arachnida|Dromopoda" ,"" ,""],
+["Salticidae",11687,0,"Phidippus audax male.jpg","Jumping spider",50,"",0,"","family","Salticoidea" ,"" ,""],
+["Ixodes ricinus",21175,0,"Ixodes ricinus on dry grass.jpg","Ixodes ricinus",50,"",0,"","species","Ixodes" ,"" ,""],
+["Latrodectus",385932,0,"Latrodectus tridecimguttatus.jpg","Latrodectus",49,"",0,"","genus","Theridiidae" ,"" ,""],
+["Diving bell spider",119195,0,"Argyroneta aquatica Paar.jpg","Diving bell spider",48,"",0,"","species","Argyroneta" ,"" ,""],
+["Argiope bruennichi",902450,0,"(MHNT) Argiope bruennichi female dorsal.jpg","Argiope bruennichi",46,"",0,"","species","Argiope" ,"" ,""]
   ]
 };
