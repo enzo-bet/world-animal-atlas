@@ -1,0 +1,64 @@
+Bichirs  and the reedfish comprise Polypteridae , a family of archaic ray-finned fishes and the only family in the order Polypteriformes .
+All the species occur in freshwater habitats in tropical Africa and the Nile River system, mainly swampy, shallow floodplains and estuaries.
+Cladistia, polypterids and their fossil relatives, are considered the sister group to all other extant ray-finned fishes (Actinopteri). They likely diverged from Actinopteri at least 330 million years ago. A closely related group, the Scanilepiformes, are known from the later Permian to the Triassic, and are likely ancestral to polypterids. The oldest polypterids are around 100 million years old, from the early Late Cretaceous of South America and Africa.
+
+
+== Anatomy ==
+Polypterids are elongated fish with a unique series of dorsal finlets which vary in number from seven to 18, instead of a single dorsal fin. Each of the dorsal finlets has bifid (double-edged) tips, and are the only fins with spines; the rest of the fins are composed of soft rays. The body is covered in thick, bonelike, and rhombic (ganoid) scales. Their jaw structure more closely resembles that of the tetrapods than that of the teleost fishes. Bichirs have a number of other primitive characteristics, including fleshy pectoral fins superficially similar to those of lobe-finned fishes. They also have a pair of slit-like spiracles on the top of their heads that are used to breathe air, two gular plates, and paired ventral lungs. Both lungs are unchambered sacs. The larger right lung reaches the whole length of the body cavity, while the smaller left lung extends to the stomach. A slit-like opening called the glottis located on the ventral side of the oesophagus leads to the right lung, and a separate opening on the right lung leads to the left lung. Four pairs of gill arches are present.
+Polypterids have a maximum body length ranging from 25 cm (9.8 in) to over 100 cm (39 in) depending on specific species and morphology.
+
+
+== Diet and traits ==
+Polypterids are nocturnal and feed on small vertebrates, crustaceans, and insects. Their common aquarium diet includes bloodworms (Chironomidae larvae). Polypterids are known to have extraordinary olfactory ability. Polypterid reproduction consists of the female laying anywhere from 100 to 300 eggs over the span of a few days, and subsequent fertilization by the male.
+
+
+== Air breathing ==
+Polypterids possess paired lungs which connect to the esophagus via a glottis. They are facultative air-breathers, accessing surface air to breathe when the water they inhabit is poorly oxygenated. Their lungs are highly vascularized to facilitate gas exchange. Deoxygenated arterial blood is brought to the lungs by paired pulmonary arteries, which branch from the fourth efferent branchial arteries (artery from the fourth gill arch), and oxygenated blood leaves the lungs in pulmonary veins. Unlike most lungfish and tetrapods, their lungs are smooth sacs instead of alveolated tissue. Polypterids are unique in that they breathe using recoil aspiration. Polypterids appear to prefer breathing air via their spiracles when undisturbed or in extremely shallow waters where they are unable to incline their body enough to breathe air through their mouth.
+
+
+== Polypterids as aquarium specimens ==
+Polypterids are popular subjects of public and large hobby aquaria. They are sometimes called dragon bichir or dragon fin in pet shops for a more appealing name due to their dragon-like appearance. Though predatory, they are otherwise peaceful, preferring to lie on the bottom (they tend to swim when there are lots of large plants present). Polypterids make good tankmates with other species large enough to not be prey but small enough to not be predators. Some aquarists note that pleco catfish eat the slime coat off of polypterids. Polypterids in captivity have life expectancies of 10–30+ years. They do well in heavily planted tanks as it mimics their natural habitat.
+
+
+== Classification ==
+In addition to the extinct genus Bawitius, the two living genera, Polypterus and Erpetoichthys, have 14 extant species:
+
+Order Polypteriformes
+Suborder Polypterioidei
+Clade Salamandrophysida
+
+Family Polypteridae
+Genus †Bawitius Grandstaff et al. 2012
+†Bawitius bartheli (Schaal 1984) Grandstaff et al. 2012 - Late Cretaceous (Cenomanian) of Egypt
+Genus †Serenoichthys Dutheil 1999a
+†Serenoichthys kemkemensis Dutheil 1999a
+Genus Erpetoichthys J. A. Smith, 1865
+Erpetoichthys calabaricus J. A. Smith, 1865 (reedfish)
+Genus Polypterus Lacépède, 1803
+†Polypterus dageti Gayet & Meunier 1996
+†Polypterus faraou Otero et al., 2006 — late Miocene
+†Polypterus sudanensis Werner & Gayet 1997
+Retropinnis group
+Polypterus retropinnis Vaillant, 1899 (West African bichir)
+Bichir group
+Polypterus ansorgii Boulenger, 1910 (Guinean bichir)
+Polypterus bichir Lacépède, 1803 (Nile bichir)
+P. b. bichir Lacepède, 1803
+P. b. lapradei Steindachner, 1869
+P. b. ornatus Arambourg 1948
+Polypterus congicus Boulenger, 1898 (Congo bichir)
+Polypterus endlicherii Heckel, 1847 (saddled bichir)
+Weeksii group
+Polypterus mokelembembe Schliewen & Schäfer, 2006 (Mokèlé-mbèmbé bichir)
+Polypterus ornatipinnis Boulenger, 1902 (ornate bichir)
+Polypterus weeksii Boulenger, 1898 (mottled bichir)
+Senegalus group
+Polypterus delhezi Boulenger, 1899 (barred bichir)
+Polypterus polli J. P. Gosse, 1988
+Polypterus palmas Ayres, 1850 (shortfin bichir)
+P. p. buettikoferi Steindachner, 1891
+P. p. palmas Ayres, 1850
+Polypterus senegalus Cuvier, 1829 (gray bichir)
+P. s. meridionalis Poll, 1941 (most likely a variant of P. s. senegalus)
+P. s. senegalus Cuvier, 1829
+Polypterus teugelsi Britz, 2004 (Teugelsi bichir)

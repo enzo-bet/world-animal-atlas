@@ -1,0 +1,69 @@
+Argiope is a genus of large orb weaver spiders in the family Araneidae. Species in the genus often have a strikingly coloured abdomen and long, often banded legs, and build large, circular orb webs that are often marked with a conspicuous white web decoration. The genus is distributed throughout the world, and most countries with tropical or temperate climates host one or more species. They are commonly found in gardens, grasslands, fields and other areas with vegetation.
+
+
+== Description ==
+Argiope are large orb weavers; females reach a body length of up to 3 cm (1.2 in). The carapace is typically covered in silvery hairs, which reflect sunlight when the spider crawls in the sun, giving it a metallic, white appearance. The head region of the carapace is considerably narrower than the wide thoracic region behind it, and the chelicerae are relatively weak. The legs are long and slender, often dark and sometimes banded. The first pair of legs is the longest and the second almost as long; the fourth pair is slightly shorter or, in African species, about as long, and the third pair is much shorter.
+The upper side of the abdomen is often brightly coloured, commonly with silver or gold and black. At its simplest the abdomen is oval and up to twice as long as it is wide, but it often has lateral lobes or projections, and in some species its rear end extends over the spinnerets. The underside usually has a dark median area with white spots, bordered by two pale longitudinal bands.
+The genus shows pronounced sexual dimorphism. The male is much smaller than the female; in African species, the female's body length can be up to five times the male's. Males of the same species vary considerably in size and colour. The male's carapace is often bare or only sparsely covered with hairs, and its chelicerae are often very small.
+
+
+== Taxonomy ==
+The genus was first described by Jean Victoire Audouin in 1826, although he wrote that it had been established by Savigny. The type species is Aranea lobata Pallas, 1772.
+In the first edition of the work in which the description appeared (Description de l'Égypte: Histoire Naturelle), Audouin used the spelling "Argyope" for both the French vernacular name and the Latin generic name. In the second edition, he continued to use "Argyope" for the French vernacular name, but the first mention of the Latin generic name was spelled "Argiope", although the binomial names of the species continued to use "Argyope". This led to controversy as to whether Audouin had intended to correct the spelling of the generic name, which is derived from the Greek αργιόπη. In 1975, the International Commission on Zoological Nomenclature validated the spelling "Argiope", on the basis that the change from the first to the second edition was an intended correction.
+
+
+=== Etymology ===
+Sources differ on the origin of the genus name. It has been said to derive from the Latin word argentum, meaning silver, but it is also given as derived from the Greek Ἀργιόπη (Argiópē), the basis on which the spelling "Argiope" rather than "Argyope" was treated as a correction (see above). Argiope is a name from Greek mythology, interpreted as meaning "she of the white face".
+
+
+=== Common names ===
+Argiope bruennichi is commonly known as the wasp spider. In Australia, Argiope keyserlingi and Argiope aetherea are known as St Andrew's cross spiders, for their habit of resting in the web with paired legs outstretched in the shape of an X, mirroring the large white web decoration beneath them, which has the same form as the cross of St Andrew.
+In North America, Argiope aurantia is commonly known as the black and yellow garden spider, zipper spider, corn spider, or writing spider, because of the similarity of its web decorations to writing.
+The East Asian species Argiope amoena is known in Japan as kogane-gumo. In the Philippines, Argiope species are known as gagambang ekis ("X spider") and gagambang pari ("priest spider"), as the spider's body resembles a priest's head with a mitre.
+
+
+=== Species ===
+As of November 2026, the genus includes 87 species and two subspecies. The list of species continues to be revised. In 2026, A. undulata, which Levi had treated as a synonym of A. pulchella in 1983, was reinstated as a valid species, and A. sapoa was found to be a synonym of Gea spinipes.
+
+
+== Distribution and habitat ==
+Argiope species are found worldwide, absent only from the coldest regions. The greatest number of species occurs in New Guinea and Australia, and the number declines towards the Asian mainland. In 1983, Levi counted 49 species in the western Pacific region including eastern Asia, 2 in Europe, 7 in the Americas and about 10 in Africa and western Asia; Bjørn's 1997 revision of the species of Africa and its neighbouring islands recognised 13.
+Three species now occur in Europe. A. bruennichi and A. lobata are widespread across the Old World, while A. trifasciata, which is native to the Americas, has spread worldwide and been introduced to Portugal.
+Most Argiope hang their conspicuous webs in the open, although some species, such as A. keyserlingi, build mainly in dense, complex vegetation (see below).
+
+
+== Behaviour and ecology ==
+
+
+=== Web ===
+
+Argiope build a characteristic orb web, usually with a stabilimentum (see below). The spiders are active by day and rest head-down at the centre of the web.
+Most orb webs are nearly invisible, but Argiope webs include a visible pattern of banded silk that is pure white. This pattern is called the stabilimentum (plural stabilimenta) or web decoration, and it reflects UV light. It is made of a thickened zigzag weave of many threads near the centre of the web. Some stabilimenta have only two bands, as in the North American A. aurantia; more commonly there are four, though not all may be present. Depending on the species, the decoration may be a vertical line, a circular weave around the centre of the web, or an X-shaped cross, which often has a hollow centre. In species that build a cross, the spider aligns one pair of its legs with each of the four lines, forming a complete "X" of white lines with the spider at its centre.
+
+Several functions have been proposed for stabilimenta. One suggestion is that they warn birds away from the web, since their bills and feathers could become gummed up with silk. Stabilimenta have been shown to play a role in attracting prey to the web, and possibly in preventing its destruction by large animals. The centres of the webs are often just under 1 metre above the ground, too low for anything much larger than a rabbit to walk under. It has therefore been speculated that the conspicuousness of the spider and its web prevents larger animals from accidentally destroying the web and possibly crushing the spider. Other studies suggest that stabilimenta may instead lead predators to the spider; species such as A. keyserlingi place their webs predominantly in closed, complex habitats, such as among sedges.
+One study found that cross-shaped decorations are more effective at attracting insects than linear ones because they better match the properties of insect form vision. The authors proposed that the linear decoration is the ancestral form, and that the cross-shaped design evolved from it in several Asian and Australian Argiope species.
+As Argiope sit in the centre of their webs during the day, they have developed several responses to predators, including dropping off the web, retreating to its periphery, and rapidly pumping the web in bursts of up to 30 seconds, similar to the motion made by the unrelated Pholcus phalangioides. Some species can instantly change the colour of their abdomen when they drop out of the web.
+
+
+=== Diet ===
+
+Like most garden spiders, Argiope eat insects and are capable of consuming prey up to twice their size. A. submaronica has been reported to occasionally feed on the small bat Rhynchonycteris naso; the report used the name A. savignyi, which is now treated as a synonym of A. submaronica.
+
+
+=== Reproduction ===
+When it is time to mate, the male spins a companion web alongside the female's. In A. bruennichi, the female often eats the male during mating. In some species, the tip of the male's pedipalp – the embolus, through which sperm is transferred – breaks off during copulation, sometimes together with other parts of the palp. The broken fragment remains in the female's genital opening and plugs it.
+After mating, the female lays her eggs and places her egg sac in the web. The sac contains between 400 and 1,400 eggs. The eggs hatch in autumn, but the spiderlings overwinter in the sac and emerge in spring. The egg sac is made of multiple layers of silk that protect its contents from damage; however, many species of insects have been observed to parasitise the egg sacs.
+
+
+=== Injury and autotomy ===
+Argiope use autotomy – restricting blood flow to one of their own legs until it falls off – to minimise blood loss due to injury. This response is triggered by pain. Honeybee and wasp venoms induce this pain in Argiope even when the injury is minor, causing the spider to drop the affected leg. The same effect can be produced by chemically fractionated components of those venoms (specifically serotonin, histamine and phospholipase A2) that also cause pain in humans.
+
+
+== Venom and bites ==
+Like almost all other spiders, Argiope are harmless to humans. They may bite if grabbed, but do not otherwise attack large animals. Their venom is not regarded as a serious medical problem for humans; it often contains a wide variety of polyamine toxins with potential as therapeutic agents.
+
+The polyamine toxins identified in Argiope venom include argiopine, argiopinines and pseudoargiopinines. Argiopine, also known as argiotoxin-636 (ArgTX-636), was first isolated from the venom of A. lobata in 1986 and was one of the first acylpolyamine toxins to be described. It is made up of residues of asparagine, arginine, 2,4-dihydroxyphenylacetic acid and a polyamine. Argiopine, the argiopinines and the pseudoargiopinines all block glutamate receptors. At concentrations of 0.01–1 μmol/L, argiopine blocks insect glutamate receptors as well as vertebrate kainate receptors and AMPA receptors; the other polyamines in the venom have a lower affinity for these receptors.
+A bite from the black and yellow garden spider (A. aurantia) is comparable to a bee sting, causing redness and swelling, and is not considered a medical concern for a healthy adult. Although the spiders are not aggressive, the very young, the elderly, people with compromised immune systems and people with known venom allergies should exercise caution around them, as they would around a beehive.
+
+
+== Gallery ==

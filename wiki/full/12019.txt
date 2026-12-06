@@ -1,0 +1,61 @@
+Theridiidae, also known as the tangle-web spiders, cobweb spiders and comb-footed spiders, is a large family of araneomorph spiders first described by Carl Jakob Sundevall in 1833. This diverse, globally distributed family includes around 3,000 species in 128 genera, and is the most common arthropod group found in human dwellings throughout the world.
+Theridiid spiders are both entelegyne, meaning that the females have a genital plate, and ecribellate, meaning that they spin sticky capture silk instead of woolly silk. They have a comb of serrated bristles (setae) on the tarsus of the fourth leg.
+The family includes some model organisms for research, including the medically important widow spiders. They are important to studies characterizing their venom and its clinical manifestation, but widow spiders are also used in research on spider silk and sexual biology, including sexual cannibalism. Anelosimus are also model organisms, used for the study of sociality, because it has evolved frequently within the genus, allowing comparative studies across species, and because it contains species varying from solitary to permanently social. These spiders are also a promising model for the study of inbreeding because all permanently social species are highly inbred.
+The Hawaiian Theridion grallator is used as a model to understand the selective forces and the genetic basis of color polymorphism within species. T. grallator is known as the "happyface" spider, as certain morphs have a pattern resembling a smiley face or a grinning clown face on their yellow body.
+
+
+== Webs ==
+They often build tangle space webs, hence the common name, but Theridiidae has a large diversity of spider web forms. Many trap ants and other ground dwelling insects using elastic, sticky silk trap lines leading to the soil surface. Webs remain in place for extended periods and are expanded and repaired, but no regular pattern of web replacement has been observed.
+The well studied kleptoparasitic members of Argyrodinae (Argyrodes, Faiditus, and Neospintharus) live in the webs of larger spiders and pilfer small prey caught by their host's web. They eat prey killed by the host spider, consume silk from the host web, and sometimes attack and eat the host itself.
+Theridiid gumfoot-webs consist of frame lines that anchor them to surroundings and of support threads, which possess viscid silk. These can either have a central retreat (Achaearanea-type) or a peripheral retreat (Latrodectus-type). Building gum-foot lines is a unique, stereotyped behaviour, and is likely homologous for Theridiidae and its sister family Nesticidae.
+Among webs without gumfooted lines, some contain viscid silk (Theridion-type) and some that are sheet-like, which do not contain viscid silk (Coleosoma-type). However, there are many undescribed web forms.
+
+
+== Taxonomy ==
+The largest genus is Theridion with over 600 species, but it is not monophyletic. Parasteatoda, previously Achaearanea, is another large genus that includes the North American common house spider.
+
+
+== Genera ==
+
+As of October 2026, this family includes 140 genera and 2,636 species:
+
+About 36 extinct genera have also been placed in the family: 
+
+†Balticoridion Wunderlich, 2008 – Baltic amber – Eocene
+†Balticpholcomma Wunderlich, 2008  – Baltic amber – Eocene
+†Burmatheridon Wunderlich, 2018  – Burmese amber – Cretaceous
+†Caudasinus Wunderlich, 2008  – Baltic amber – Eocene
+†Clavibertus Wunderlich, 2008  – Baltic amber – Eocene
+†Clya C. L. Koch & Berendt, 1854  – Baltic amber, Rovno amber – Eocene/Oligocene
+†Cornutidion Wunderlich, 1988  – Dominican amber – Miocene
+†Cretotheridion Wunderlich, 2015  – Burmese amber – Cretaceous
+†Cymbiopholcomma Wunderlich, 2008  – Baltic amber – Eocene
+†Eoasagena Wunderlich, 2008  – Baltic amber – Eocene
+†Eolyrifer Wunderlich, 2008  – Baltic amber – Eocene
+†Eomysmena Petrunkevitch, 1942  – Baltic amber, Chiapas amber – Eocene, Miocene
+†Eoteutana Wunderlich, 2008  – Baltic amber – Eocene
+†Euryopus Menge in C. L. Koch & Berendt, 1854  – Baltic amber – Eocene
+†Femurraptor Wunderlich, 2011  – Dominican amber – Miocene
+†Globulidion Wunderlich, 2008  – Baltic amber – Eocene
+†Hirsutipalpus Wunderlich, 2008  – Baltic amber – Eocene
+†Kochiuridion Wunderlich, 2008  – Baltic amber – Eocene
+†Medela Petrunkevitch, 1942  – Baltic amber – Eocene
+†Mimetidion Wunderlich, 2008  – Baltic amber – Eocene
+†Nanomysmena Petrunkevitch, 1958  – Baltic amber – Eocene
+†Nanosteatoda Wunderlich, 2008  – Baltic amber – Eocene
+†Obscuropholcomma Wunderlich, 2008  – Baltic amber, Rovno amber – Eocene/Oligocene
+†Praetereuryopis Wunderlich, 2008  – Baltic amber – Eocene
+†Praetereuryopis Wunderlich, 2008  – Baltic amber – Eocene
+†Pronepos Petrunkevitch, 1963  – Chiapas amber – Miocene
+†Protosteatoda Wunderlich, 2008  – Baltic amber – Eocene
+†Pseudoteutana Wunderlich, 2008  – Baltic amber – Eocene
+†Rugapholcomma Wunderlich, 2008  – Baltic amber – Eocene
+†Spinisinus Wunderlich, 2008  – Baltic amber – Eocene
+†Spinitharinus Wunderlich, 2008  – Baltic amber – Eocene
+†Succinobertus Wunderlich, 2008  – Baltic amber – Eocene
+†Succinura Wunderlich, 2008  – Baltic amber – Eocene
+†Thyelia C. L. Koch & Berendt, 1854  – Baltic amber – Eocene
+†Unispinatoda Wunderlich, 2008  – Baltic amber – Eocene
+†Vicipholcomma Wunderlich, 2008  – Baltic amber – Eocene
+†Rovnopholcomma Eskov et al., 2026  – Rovno amber – Eocene/Oligocene
+The oldest known stem-group member of the family is Cretotheridion from the Cenomanian aged Burmese amber of Myanmar.
