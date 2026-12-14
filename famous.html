@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Famous animals: space dogs, war heroes, internet cats and more · World Animal Atlas</title>
+<meta name="description" content="The most famous animals in history: Laika and the space animals, war heroes like Wojtek the bear, loyal Hachikō, Dolly the sheep, Grumpy Cat, Secretariat and more, with their stories.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0e0d16">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<style>.pg-wrap{max-width:1150px;margin:0 auto}.pg-tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:8px 0 18px}.pg-tabs button{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 14px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}.pg-tabs button.on{background:var(--accent);color:#0b0f0c;border-color:var(--accent)}@media(max-width:700px){.pg-tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:6px;scrollbar-width:none}.pg-tabs button{flex:none}}.fa-sec{margin:28px 0 8px}.fa-sec h2{margin:0 0 4px}.fa-sec>p{color:var(--muted);margin:0 0 12px}</style>
+</head>
+<body data-page="famous">
+<main class="pg-wrap">
+  <section class="hero" style="text-align:center"><p class="kicker">Famous animals</p><h1>Animals who <span class="grad">made history</span></h1>
+    <p class="lead">Space pioneers, war heroes, loyal dogs, record-breakers and internet stars. Click any animal for its story.</p></section>
+  <div class="pg-tabs" id="tabs"></div>
+  <div id="secs"><p class="muted" style="text-align:center">Loading…</p></div>
+  <p style="text-align:center;margin:30px 0"><a class="btn" href="browse.html?kind=individual">See all famous animals →</a></p>
+</main>
+
+<script src="data-index.js"></script>
+<script src="wikitext.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script>
+(() => {
+  const G = [
+    ["space", "🚀 Space pioneers", "The animals who flew before, and alongside, the first astronauts.", ["Laika", "Ham", "Félicette", "Belka and Strelka", "Albert II", "Enos", "Miss Baker", "Gordo", "Tsygan and Dezik", "Zvezdochka", "Chernushka", "Arabella", "Mr. Jiggs"]],
+    ["war", "🎖️ War heroes", "Animals decorated for courage in war and rescue work.", ["Wojtek", "Sergeant Stubby", "Cher Ami", "Simon", "G.I. Joe", "Unsinkable Sam", "Patron", "Sergeant Reckless", "Judy", "Rags", "Smoky", "Chips", "Gander", "Warrior", "Magawa"]],
+    ["loyal", "🐕 Loyal and heroic dogs", "Dogs remembered for loyalty, rescues and long journeys.", ["Hachikō", "Balto", "Togo", "Greyfriars Bobby", "Barry", "Fido", "Bobbie the Wonder Dog", "Owney", "Hachi", "Swansea Jack", "Station Jim", "Bamse"]],
+    ["science", "🔬 Science and smarts", "Animals that changed what we know about animal minds and biology.", ["Dolly the Sheep", "Koko", "Avian Learning EXperiment", "Clever Hans", "Washoe", "Kanzi", "Nim Chimpsky", "Chaser", "Betty", "Akeakamai", "Jack", "52-hertz whale", "Ayumu", "Nim"]],
+    ["zoo", "🦁 Zoo and wild stars", "Celebrities of zoos, aquariums and the wild.", ["Knut", "Harambe", "Lonesome George", "Jumbo", "Snowflake", "Moo Deng", "Fiona", "Pesto", "Punch-kun", "Gustave", "Cecil", "Tilikum", "Old Tom", "Lin Wang", "Pan Pan", "Tian Tian", "Bao Bao", "Guy the Gorilla", "Sudan", "Chester Zoo"]],
+    ["internet", "😹 Internet famous", "Animals who became memes and online stars.", ["Grumpy Cat", "Kabosu", "Lil Bub", "Maru", "Tombili", "Keyboard Cat", "Boo", "Nyan Cat", "Jiff", "Tuna", "Marnie", "Hamilton the Hipster Cat", "Colonel Meow", "Venus"]],
+    ["record", "🏆 Record breakers", "The oldest, biggest and most extraordinary.", ["Jonathan", "Creme Puff", "Bluey", "Bobi", "Harriet", "Tu'i Malila", "Ming", "Granny", "Spike", "Zeus", "Big Jake", "Wisdom", "Adwaita", "Henry", "Cookie"]],
+    ["race", "🐎 Champion racehorses", "Legends of the turf.", ["Secretariat", "Seabiscuit", "Phar Lap", "Red Rum", "Frankel", "Man o' War", "Winx", "Black Caviar", "Arkle", "Eclipse", "Citation", "Desert Orchid", "Shergar", "American Pharoah", "Makybe Diva", "Northern Dancer"]],
+    ["actor", "🎬 Animal actors", "Stars of film and television.", ["Rin Tin Tin", "Pal", "Keiko", "Uggie", "Bart the Bear", "Terry", "Higgins", "Crystal", "Moose", "Strongheart", "Trigger", "Mister Ed", "Bamboo Harvester", "Orangey", "Brandy"]],
+    ["history", "👑 Animals of leaders and legends", "Animals who stood beside famous people.", ["Bucephalus", "Incitatus", "Larry", "Blondi", "Bo", "Socks", "Marengo", "Copenhagen", "Traveller", "Palmerston", "Nils Olav", "Argos", "Hanno", "Fala", "Checkers", "Buddy", "Diamond", "Boatswain", "Sefton"]],
+    ["strange", "🤯 Strange but true", "Stories that sound made up, but aren't.", ["Mike the Headless Chicken", "Paul the Octopus", "Mary", "Stubbs", "F. D. C. Willard", "Champawat Tiger", "Topsy", "Old Abe", "Oscar", "Tamworth Two", "Sweet Pea", "Cassius"]],
+  ];
+  const esc = MA.esc;
+  MA.loadKind("individual").then(() => {
+    const L = (window.EDU || {}).individual || [], byName = {};
+    L.forEach(x => { const k = x[0].toLowerCase(); if (!byName[k]) byName[k] = x; });
+    const seen = new Set();
+    const groups = G.map(g => [g, g[3].map(n => byName[n.toLowerCase()]).filter(x => x && !seen.has(x[1]) && seen.add(x[1]))]).filter(([, xs]) => xs.length);
+    document.getElementById("tabs").innerHTML = groups.map(([g]) => `<button data-s="${g[0]}">${esc(g[1])}</button>`).join("");
+    document.getElementById("secs").innerHTML = groups.map(([g, xs]) => `<section class="fa-sec" id="s-${g[0]}"><h2>${esc(g[1])}</h2><p>${esc(g[2])}</p><div class="grid">${xs.map(x => MA.card("individual", x)).join("")}</div></section>`).join("");
+    document.getElementById("tabs").onclick = e => { const b = e.target.closest("button"); if (b) document.getElementById("s-" + b.dataset.s).scrollIntoView({ behavior: "smooth", block: "start" }); };
+  });
+})();
+</script>
+
+<script src="chat.js" data-site="World Animal Atlas" data-repo="enzo-bet/world-animal-atlas" data-repo-id="R_kgDOWCJDKw" data-category="General" data-category-id="DIC_kwDOWCJDK84DMW6S" defer></script>
+<script src="atlas-links.js" data-site="animal" defer></script>
+<script src="/mobile.js" defer></script>
+</body>
+</html>

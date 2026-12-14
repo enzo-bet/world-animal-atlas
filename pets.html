@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet care guides: how to look after 31 popular pets · World Animal Atlas</title>
+<meta name="description" content="How to care for dogs, cats, rabbits, guinea pigs, hamsters, rats, ferrets, budgies, chickens, goldfish, bettas, axolotls, geckos, bearded dragons, snakes, tortoises, tarantulas and more: housing, food, health, cost and the law.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0e0d16">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<style>.pg-wrap{max-width:1150px;margin:0 auto}.pg-tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:8px 0 18px}.pg-tabs button{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 14px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}.pg-tabs button.on{background:var(--accent);color:#0b0f0c;border-color:var(--accent)}@media(max-width:700px){.pg-tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:6px;scrollbar-width:none}.pg-tabs button{flex:none}}.pet-pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.pet-pick button{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:12px;padding:10px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;text-align:left;display:flex;gap:8px;align-items:center}.pet-pick button span{font-size:22px}.pet-pick button.on{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset}.pet-g{margin:18px 0 8px;color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.06em}.pet-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px 26px;margin-top:22px;line-height:1.6}.pet-card h2{margin:0 0 6px}.pet-facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;margin:12px 0 6px}.pet-facts div{background:var(--surface2);border-radius:10px;padding:8px 10px;font-size:13.5px}.pet-facts b{display:block;font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.pet-sec{margin-top:14px}.pet-sec h3{margin:0 0 3px;font-size:16px}.pet-sec p{margin:0}.pet-warn{border-left:4px solid #f87171;padding:8px 12px;background:var(--surface2);border-radius:8px}.pet-law{border-left:4px solid var(--accent);padding:8px 12px;background:var(--surface2);border-radius:8px}.lvl1{color:#4ade80}.lvl2{color:#facc15}.lvl3{color:#fb923c}.pet-intro{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px 22px;line-height:1.6;margin-bottom:18px}.pet-intro ul{margin:6px 0 0;padding-left:20px}@media(max-width:700px){.pet-card{padding:16px 14px}}</style>
+</head>
+<body data-page="pets">
+<main class="pg-wrap">
+  <section class="hero" style="text-align:center"><p class="kicker">Pets · How to care for them</p><h1>Pet care, <span class="grad">pet by pet</span></h1>
+    <p class="lead">31 popular pets that are legal to keep in most places: their home, food, daily care, company, health, warning signs, cost and the rules where you live.</p></section>
+  <div class="pet-intro"><b>Before you get any pet</b>
+    <ul>
+      <li><b>Check the law</b> where you live: your country, state, city and landlord. Some pets on this page are banned or need permits in some places, as noted.</li>
+      <li><b>Find a vet first.</b> Rabbits, birds, reptiles and other "exotic" pets need a vet who knows the species.</li>
+      <li><b>Think in years.</b> A rabbit lives about 10 years, a parrot can outlive you, a tortoise can live 80.</li>
+      <li><b>Adopt if you can.</b> Shelters and rescues have dogs, cats, rabbits, guinea pigs, rats, birds and even reptiles.</li>
+      <li><b>Never release a pet</b> into the wild. It's cruel to the animal and harms wildlife, and it's illegal in many places.</li>
+    </ul>
+    <p class="muted" style="margin:8px 0 0;font-size:13px">These guides are general advice, not a substitute for a vet. Costs are rough yearly figures in US dollars after setup, and they vary a lot by country.</p></div>
+  <div id="pick"></div>
+  <div id="card"></div>
+</main>
+<script src="pets-data.js"></script>
+
+<script src="data-index.js"></script>
+<script src="wikitext.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script>
+(() => {
+  const esc = MA.esc, P = window.PETS || [], $ = s => document.querySelector(s);
+  const LV = ["", "Good for beginners", "Some experience helps", "For experienced keepers"];
+  const groups = [...new Set(P.map(p => p.g))];
+  $("#pick").innerHTML = groups.map(g => `<div class="pet-g">${esc(g)}</div><div class="pet-pick">${P.filter(p => p.g === g).map(p => `<button data-p="${p.id}"><span>${p.e}</span>${esc(p.n)}</button>`).join("")}</div>`).join("");
+  const sec = (t, v, cls) => v ? `<div class="pet-sec${cls ? " " + cls : ""}"><h3>${t}</h3><p>${esc(v)}</p></div>` : "";
+  function show(id, scroll) {
+    const p = P.find(x => x.id === id) || P[0];
+    document.querySelectorAll("#pick button").forEach(b => b.classList.toggle("on", b.dataset.p === p.id));
+    $("#card").innerHTML = `<article class="pet-card"><h2>${p.e} ${esc(p.n)}</h2><p class="lvl${p.lvl}" style="margin:0;font-weight:700">${LV[p.lvl]}</p>
+      <div class="pet-facts"><div><b>Lifespan</b>${esc(p.life)}</div><div><b>Adult size</b>${esc(p.size)}</div><div><b>Time each day</b>${esc(p.time)}</div><div><b>Rough cost a year</b>${esc(p.cost)}</div></div>
+      ${sec("🏠 Home", p.home)}${sec("🥕 Food and water", p.food)}${sec("🧹 Daily and weekly care", p.care)}${sec("🤝 Company", p.social)}${sec("🩺 Health and vet care", p.health)}
+      ${sec("🚨 See a vet if you notice", p.signs, "pet-warn")}${sec("💡 Good to know", p.know)}${sec("⚖️ The law", p.law, "pet-law")}
+      <p style="margin-top:14px">${p.link ? `<a href="${p.link[0]}">${esc(p.link[1])} →</a> · ` : ""}<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(p.wiki.replace(/ /g, "_"))}" target="_blank" rel="noopener">Read about ${esc(p.n.replace(/ \(.*\)$/, ""))} on Wikipedia ↗</a></p></article>`;
+    if (scroll) $("#card").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  $("#pick").onclick = e => { const b = e.target.closest("button"); if (!b) return; history.replaceState(null, "", "#" + b.dataset.p); show(b.dataset.p, true); };
+  show(location.hash.slice(1), false);
+  window.addEventListener("hashchange", () => show(location.hash.slice(1), true));
+})();
+</script>
+
+<script src="chat.js" data-site="World Animal Atlas" data-repo="enzo-bet/world-animal-atlas" data-repo-id="R_kgDOWCJDKw" data-category="General" data-category-id="DIC_kwDOWCJDK84DMW6S" defer></script>
+<script src="atlas-links.js" data-site="animal" defer></script>
+<script src="/mobile.js" defer></script>
+</body>
+</html>
